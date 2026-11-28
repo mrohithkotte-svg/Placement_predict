@@ -1,174 +1,165 @@
 # 🎓 Placement Prediction System
 
-### A Machine Learning-Based Student Placement Analysis and Prediction Application
+### Interactive Machine Learning Application for Student Data Analysis
 
-An interactive web application built using Python, Flask, and Machine Learning techniques to analyze student academic performance, explore placement trends, and develop predictive models.
+A Python and Flask-based web application that explores student placement data through exploratory data analysis, data preprocessing, regression, classification, and clustering algorithms.
 
----
+## 🚀 Features
 
-## 📌 Project Overview
+- **Data Loading:** Dataset inspection, statistical summaries and missing-value analysis.
+- **Exploratory Data Analysis:** Visualize distributions, patterns and relationships in student data.
+- **Data Preprocessing:** Prepare datasets for Machine Learning.
+- **Regression:** Linear Regression.
+- **Classification:** Logistic Regression, Decision Tree and Random Forest.
+- **Ensemble Learning:** Bagging and Boosting.
+- **Clustering:** K-Means, Hierarchical Clustering and DBSCAN.
+- **Interactive Interface:** Separate web pages for different analytical modules.
 
-The Placement Prediction System focuses on analyzing student placement-related data using Machine Learning.
+## 🛠️ Tech Stack
 
-The application provides an interactive interface for data loading, exploratory data analysis, data preprocessing, model training, and student placement analysis.
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Flask | Backend web framework |
+| HTML | Web interface |
+| CSS | Styling |
+| JavaScript | Frontend functionality |
+| Pandas | Data manipulation |
+| NumPy | Numerical computing |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+| SciPy | Scientific computing |
 
-It also explores different Machine Learning algorithms for classification, regression, and clustering tasks.
-
----
-
-## ✨ Key Modules
-
-### 1. Data Loading
-- Load student placement datasets.
-- Display dataset information.
-- Inspect rows, columns, and data quality.
-
-### 2. Exploratory Data Analysis (EDA)
-- Analyze student academic performance.
-- Explore placement trends.
-- Visualize feature distributions.
-- Examine relationships between variables.
-- Generate statistical visualizations.
-
-### 3. Data Preprocessing
-- Handle missing values.
-- Encode categorical variables.
-- Apply feature transformations.
-- Perform feature scaling.
-- Prepare data for Machine Learning models.
-
-### 4. Machine Learning Algorithms
+## 🧠 Machine Learning Algorithms
 
 **Regression**
 - Linear Regression
-- Salary Package Prediction
 
 **Classification**
 - Logistic Regression
 - Decision Tree
 - Random Forest
+
+**Ensemble Methods**
 - Bagging
 - Boosting
 
-### 5. Clustering
-- K-Means Clustering
+**Clustering**
+- K-Means
 - Hierarchical Clustering
 - DBSCAN
 
----
-
-## 🛠️ Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Programming Language | Python |
-| Web Framework | Flask |
-| Frontend | HTML, CSS, JavaScript |
-| Data Processing | Pandas, NumPy |
-| Data Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn |
-| Scientific Computing | SciPy |
-
----
-
 ## 📊 Dataset
 
-The project uses a student placement dataset containing academic, aptitude, communication, and placement-related attributes.
+The project uses a student placement dataset containing approximately 50,000 records and 32 features.
 
-Dataset characteristics:
-- Approximately 50,000 records.
-- 32 columns.
-- Student academic and placement-related information.
+The dataset supports student data analysis and experimentation with different Machine Learning techniques.
 
----
-
-## 🏗️ Application Architecture
+## 📁 Project Structure
 
 ```text
-Placement Prediction System
+Placement_Predict/
 │
 ├── app.py
+├── load_data.py
+├── placement_eda.py
+├── preprocessing.py
 │
-├── Data Loading
+├── linear_regression.py
+├── Logistic_Regression.py
+├── decision_tree.py
+├── random_forest.py
+├── bagging.py
+├── boosting.py
 │
-├── Exploratory Data Analysis
-│
-├── Data Preprocessing
-│
-├── Regression Models
-│
-├── Classification Models
-│
-├── Clustering Algorithms
+├── kmeans.py
+├── hierarchical.py
+├── dbscan.py
 │
 ├── templates/
+│   ├── index.html
+│   ├── eda.html
+│   ├── preprocessing.html
+│   ├── linear_regression.html
+│   ├── logistic_regression.html
+│   ├── decision_tree.html
+│   ├── random_forest.html
+│   ├── bagging.html
+│   ├── boosting.html
+│   ├── kmeans.html
+│   ├── hierarchical.html
+│   └── dbscan.html
 │
-└── static/
-    ├── css/
-    ├── js/
-    └── charts/
+├── static/
+├── requirements.txt
+└── README.md
 ```
 
----
+## ⚙️ Installation and Setup
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Python 3
-- Flask
-- Basic knowledge of Machine Learning
-
-### Run Locally
-
-1. Clone this repository.
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/mrohithkotte-svg/placement_predict.git
+git clone https://github.com/mrohithkotte-svg/Placement_predict.git
 ```
 
-2. Navigate to the project directory.
+**2. Navigate into the project**
 
-3. Install the required Python dependencies.
+```bash
+cd Placement_predict
+```
 
-4. Run the Flask application.
+**3. Create a virtual environment**
+
+```bash
+python -m venv .venv
+```
+
+**4. Activate the environment**
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**6. Run the application**
 
 ```bash
 python app.py
 ```
 
-5. Open the local Flask address displayed in your terminal.
-
----
+Open the local Flask URL displayed in your terminal.
 
 ## 🎯 Project Objectives
 
-- Understand student placement patterns.
-- Apply Machine Learning algorithms to real-world datasets.
-- Perform data preprocessing and exploratory analysis.
-- Compare different predictive modeling techniques.
-- Build an interactive Machine Learning web application.
+- Understand student placement-related datasets.
+- Apply different Machine Learning algorithms.
+- Explore data preprocessing techniques.
+- Compare regression, classification and clustering approaches.
+- Develop an interactive web application using Flask.
 
----
+## 🔮 Future Scope
 
-## 🔮 Future Improvements
-
-- Improve predictive model performance.
-- Add more evaluation metrics.
-- Enhance the user interface.
-- Improve model comparison and visualization.
-- Integrate additional Machine Learning algorithms.
-
----
+- Complete the placement prediction module.
+- Improve model evaluation and comparison.
+- Add additional Machine Learning algorithms.
+- Enhance interactive visualizations.
+- Improve the overall user experience.
 
 ## 👨‍💻 Author
 
 **Mani Rohith**
 
-GitHub: [@mrohithkotte-svg](https://github.com/mrohithkotte-svg)
+GitHub: [mrohithkotte-svg](https://github.com/mrohithkotte-svg)
 
 ---
 
-<p align="center">
-  <b>Turning Student Data into Meaningful Insights with Machine Learning 🚀</b>
-</p>
+⭐ If you find this project interesting, consider giving it a star!
